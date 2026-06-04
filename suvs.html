@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 1. MODIFICA AQUÍ: Cambia el título según la categoría -->
+    <title> Dreamscars | SUVs</title> 
+    <link rel="stylesheet" href="/CSS/Autos.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN (Se mantiene idéntica a la principal) -->
+    <nav class="main-navbar" style="display: flex; align-items: center; justify-content: space-between; padding: 10px 20px;">
+        <div class="nav-logo" style="display: flex; align-items: center; gap: 10px;">
+            <img src="FOTOS/logotipo.png" alt="Dreamscars Logo" style="max-height: 50px; width: auto; object-fit: contain;">
+            <h1 style="margin: 0; font-size: 1.8rem;">Dreamscars</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sedanes.html">Sedanes</a></li>
+            <li><a href="suvs.html">SUVs</a></li>
+            <li><a href="deportivos.html">Deportivos</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER DE LA CATEGORÍA -->
+    <header class="category-header" style="text-align: center; padding: 60px 20px; background-color: #f8f9fa;">
+        <!-- 2. MODIFICA AQUÍ: Título principal de la sección -->
+        <h2 style="font-size: 2.5rem; margin-bottom: 10px;"> Categoría: SUVs</h2>
+        <!-- 3. MODIFICA AQUÍ: Breve eslogan o descripción corta -->
+        <p style="font-size: 1.2rem; color: #666;"> Potencia, versatilidad y espacio sin límites para cualquier camino.</p>
+    </header>
+
+    <main style="padding: 40px 20px; max-width: 1200px; margin: 0 auto;">
+
+        <!-- SECCIÓN: DESCRIPCIÓN Y DETALLES DE LA CATEGORÍA -->
+        <section class="category-details" style="margin-bottom: 60px; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+            <h3 style="font-size: 1.8rem; margin-bottom: 15px; color: #333;">¿Por qué elegir una SUV?</h3>
+            
+            <!-- 4. MODIFICA AQUÍ: Texto largo descriptivo -->
+            <p style="line-height: 1.6; color: #555; margin-bottom: 25px;">
+                Nuestra exclusiva línea de SUVs está diseñada para quienes buscan el equilibrio perfecto entre aventura familiar y sofisticación urbana. Con una posición de manejo elevada que mejora la visibilidad, tracción adaptable para terrenos difíciles y un habitáculo sumamente espacioso, estos vehículos te brindan la confianza necesaria para conquistar cualquier trayecto con la máxima comodidad.
+            </p>
+
+            <!-- 5. MODIFICA AQUÍ: Lista de detalles técnicos o ventajas clave -->
+            <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Características Destacadas:</h4>
+            <ul style="padding-left: 20px; line-height: 1.8; color: #555;">
+                <li><strong>Espacio modular:</strong> Asientos abatibles para maximizar la capacidad de carga según tus necesidades.</li>
+                <li><strong>Tracción inteligente:</strong> Sistemas AWD/4WD ideales para escapadas fuera de la ciudad o superficies resbaladizas.</li>
+                <li><strong>Seguridad proactiva:</strong> Sensores de punto ciego, cámaras 360° y frenado autónomo de emergencia.</li>
+                <li><strong>Gran altura al suelo:</strong> Diseñada para superar obstáculos urbanos y caminos irregulares sin complicaciones.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: CATÁLOGO DE AUTOS (OPCIONES DISPONIBLES) -->
+        <section class="category-catalog">
+            <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 40px; color: #333;">Modelos Disponibles</h3>
+            
+            <!-- Contenedor de las tarjetas de autos -->
+            <div class="autos-grid" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+
+                <!-- TARJETA AUTO 1 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 6. MODIFICA AQUÍ: Ruta de la foto del primer auto -->
+                    <img src="FOTOS/suvs urbana.jpg" alt="Modelo SUV Compacta" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 7. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Compacta Urbana</h4>
+                        <!-- 8. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Motor 1.5L Turbo | Transmisión CVT | Conectividad Inalámbrica</p>
+                        <!-- 9. MODIFICA AQUÍ: Enlace o botón de acción -->
+                        <a href="/suvs/suv1.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 2 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 10. MODIFICA AQUÍ: Ruta de la foto del segundo auto -->
+                    <img src="FOTOS/7.jpg" alt="Modelo SUV Familiar" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 11. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Familiar 3 Filas</h4>
+                        <!-- 12. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Motor V6 3.5L | Capacidad 7 Pasajeros | Techo Panorámico</p>
+                        <!-- 13. MODIFICA AQUÍ: Botón de acción -->
+                        <a href="suvs/suv2.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 3 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 14. MODIFICA AQUÍ: Ruta de la foto del tercer auto -->
+                    <img src="FOTOS/subt44.jpg" alt="Modelo SUV Todoterreno" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 15. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Todoterreno 4x4</h4>
+                        <!-- 16. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Tracción 4WD Avanzada | Modos de Terreno | Suspensión Reforzada</p>
+                        <!-- 17. MODIFICA AQUÍ: Botón de acción -->
+                        <a href="suvs/suv3.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                    </div>
+                </div>
+
+
+                     <!-- TARJETA AUTO SUV 4 -->
+                    <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <img src="FOTOS/Osuup.jpg" alt="Modelo SUV Familiar Premium" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                    <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Familiar Premium (2025)</h4>
+                    <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">3 Filas de Asientos | Pantalla de 12.3" | Asistencias de Manejo ADAS</p>
+                    <a href="suvs/suv4.htm" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                    </div>
+                    </div>
+
+                   <!-- TARJETA AUTO SUV 5 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+              <img src="FOTOS/OIP.jpg" alt="Modelo SUV Urbana Híbrida" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                  <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Compacta Híbrida</h4>
+                 <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Motor Eco-Hybrid | Rendimiento 22 km/L | Techo Panorámico</p>
+                       <a href="suvs/suv5.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                    </div>
+                         </div>
+
+                   <!-- TARJETA AUTO SUV 6 -->
+                    <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                     <img src="FOTOS/OIP.webp" alt="Modelo SUV Deportiva Coupé" style="width: 100%; height: 200px; object-fit: cover;">
+                     <div style="padding: 20px;">
+                  <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">SUV Sport Coupé Turbo</h4>
+                      <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Motor 2.0L Turbo | 250 hp | Rines de Aluminio 19"</p>
+                   <a href="suvs/suv6.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar SUV</a>
+                         </div>
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (Idéntico al principal) -->
+    <footer style="text-align: center; padding: 20px; background-color: #f1f1f1; margin-top: 40px;">
+        <p>copy; 2026 Dreamscars. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

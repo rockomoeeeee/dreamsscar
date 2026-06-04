@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 1. MODIFICA AQUÍ: Cambia el título según la categoría -->
+    <title> Dreamscars | Eléctricos</title> 
+    <link rel="stylesheet" href="/CSS/Autos.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN (Se mantiene idéntica a la principal) -->
+    <nav class="main-navbar" style="display: flex; align-items: center; justify-content: space-between; padding: 10px 20px;">
+        <div class="nav-logo" style="display: flex; align-items: center; gap: 10px;">
+            <img src="FOTOS/logotipo.png" alt="Dreamscars Logo" style="max-height: 50px; width: auto; object-fit: contain;">
+            <h1 style="margin: 0; font-size: 1.8rem;">Dreamscars</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sedanes.html">Sedanes</a></li>
+            <li><a href="suvs.html">SUVs</a></li>
+            <li><a href="electricos.html">Eléctricos</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER DE LA CATEGORÍA -->
+    <header class="category-header" style="text-align: center; padding: 60px 20px; background-color: #f8f9fa;">
+        <!-- 2. MODIFICA AQUÍ: Título principal de la sección -->
+        <h2 style="font-size: 2.5rem; margin-bottom: 10px;"> Categoría: Eléctricos</h2>
+        <!-- 3. MODIFICA AQUÍ: Breve eslogan o descripción corta -->
+        <p style="font-size: 1.2rem; color: #666;"> Innovación, torque instantáneo y una conducción sustentable hacia el futuro.</p>
+    </header>
+
+    <main style="padding: 40px 20px; max-width: 1200px; margin: 0 auto;">
+
+        <!-- SECCIÓN: DESCRIPCIÓN Y DETALLES DE LA CATEGORÍA -->
+        <section class="category-details" style="margin-bottom: 60px; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+            <h3 style="font-size: 1.8rem; margin-bottom: 15px; color: #333;">¿Por qué elegir un Auto Eléctrico?</h3>
+            
+            <!-- 4. MODIFICA AQUÍ: Texto largo descriptivo -->
+            <p style="line-height: 1.6; color: #555; margin-bottom: 25px;">
+                Nuestra selección de autos eléctricos representa la vanguardia de la ingeniería automotriz. Diseñados para ofrecer una aceleración lineal e inmediata sin emisiones, estos vehículos combinan un silencio de marcha inigualable con plataformas de baterías de última generación. Experimenta viajes de larga autonomía, tecnología de conectividad avanzada y la máxima eficiencia en cada kilómetro recorrido.
+            </p>
+
+            <!-- 5. MODIFICA AQUÍ: Lista de detalles técnicos o ventajas clave -->
+            <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Características Destacadas:</h4>
+            <ul style="padding-left: 20px; line-height: 1.8; color: #555;">
+                <li><strong>Torque instantáneo:</strong> Aceleración inmediata desde cero gracias a sus eficientes motores síncronos.</li>
+                <li><strong>Autonomía extendida:</strong> Baterías de alta densidad con sistemas de gestión térmica optimizados.</li>
+                <li><strong>Carga ultra rápida:</strong> Arquitecturas eléctricas compatibles con estaciones de corriente continua (DC).</li>
+                <li><strong>Frenado regenerativo:</strong> Recuperación de energía al desacelerar para maximizar el rango de viaje.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: CATÁLOGO DE AUTOS (OPCIONES DISPONIBLES) -->
+        <section class="category-catalog">
+            <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 40px; color: #333;">Modelos Disponibles</h3>
+            
+            <!-- Contenedor de las tarjetas de autos -->
+            <div class="autos-grid" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+
+                <!-- TARJETA AUTO 1 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 6. MODIFICA AQUÍ: Ruta de la foto del primer auto -->
+                    <img src="FOTOS/electrico1.jpg" alt="Modelo Sedán Eléctrico" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 7. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">E-Vision Sedan Pro</h4>
+                        <!-- 8. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Batería 82 kWh | Autonomía 550 km WLTP | Tracción Integral AWD</p>
+                        <!-- 9. MODIFICA AQUÍ: Enlace o botón de acción -->
+                        <a href="electricos/electrico1.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 2 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 10. MODIFICA AQUÍ: Ruta de la foto del segundo auto -->
+                    <img src="FOTOS/electrico2.jpg" alt="Modelo SUV Eléctrica" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 11. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">CyberCrossover E-X</h4>
+                        <!-- 12. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Batería 95 kWh | Chasis de Aluminio Ligero | Carga Rápida 150 kW</p>
+                        <!-- 13. MODIFICA AQUÍ: Botón de acción -->
+                        <a href="electricos/electrico2.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 3 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- 14. MODIFICA AQUÍ: Ruta de la foto del tercer auto -->
+                    <img src="FOTOS/electrico3.jpg" alt="Modelo Urbano Compacto" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- 15. MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">Volt City Smart</h4>
+                        <!-- 16. MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Batería 40 kWh | Ideal para Ciudad | Conectividad Inteligente 5G</p>
+                        <!-- 17. MODIFICA AQUÍ: Botón de acción -->
+                        <a href="sedanes/sedan3.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 4 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- MODIFICA AQUÍ: Ruta de la foto del cuarto auto -->
+                    <img src="FOTOS/electrico4.jpg" alt="Modelo Deportivo Eléctrico" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">Lightning GT Sport</h4>
+                        <!-- MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Dual Motor | 600 HP | 0-100 km/h en 3.1s | Arquitectura de 800V</p>
+                        <!-- MODIFICA AQUÍ: Botón de acción -->
+                        <a href="sedanes/sedan4.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 5 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- MODIFICA AQUÍ: Ruta de la foto del quinto auto -->
+                    <img src="FOTOS/electrico5.jpg" alt="Modelo Hypercar Eléctrico" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">Zeus Hyper-E</h4>
+                        <!-- MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Cuatro Motores | 1200 HP | Aerodinámica Activa | Edición Limitada</p>
+                        <!-- MODIFICA AQUÍ: Botón de acción -->
+                        <a href="sedanes/sedan5.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>
+
+                <!-- TARJETA AUTO 6 -->
+                <div class="auto-card" style="border: 1px solid #eee; border-radius: 8px; background: #fff; max-width: 350px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <!-- MODIFICA AQUÍ: Ruta de la foto del sexto auto -->
+                    <img src="FOTOS/electrico6.jpg" alt="Modelo Hatchback Eléctrico" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <!-- MODIFICA AQUÍ: Nombre y año del auto -->
+                        <h4 style="margin: 0 0 10px 0; font-size: 1.4rem;">NeoVolt Hatchback</h4>
+                        <!-- MODIFICA AQUÍ: Especificaciones rápidas del auto -->
+                        <p style="color: #666; font-size: 0.95rem; margin-bottom: 15px;">Batería 62 kWh | Autonomía 420 km | Asistencias de Conducción ADAS</p>
+                        <!-- MODIFICA AQUÍ: Botón de acción -->
+                        <a href="sedanes/sedan6.html" style="display: inline-block; background-color: #333; color: #fff; text-decoration: none; padding: 10px 15px; border-radius: 4px; font-weight: bold; font-size: 0.9rem;">Cotizar Eléctrico</a>
+                    </div>
+                </div>     
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (Idéntico al principal) -->
+    <footer style="text-align: center; padding: 20px; background-color: #f1f1f1; margin-top: 40px;">
+        <p>copy; 2026 Dreamscars. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

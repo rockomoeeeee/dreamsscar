@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamscars | Venta de Autos</title>
+    <link rel="stylesheet" href="/CSS/Autos.css">
+</head>
+<body>
+
+    <nav class="main-navbar">
+        <div class="nav-logo">
+            <img src="FOTOS/logotipo.png" alt="Dreamscars Logo">
+            <h1>Dreamscars</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sedanes.html">Sedanes</a></li>
+            <li><a href="suvs.html">SUVs</a></li>
+            <li><a href="deportivos.html">Deportivos</a></li>
+            <li><a href="electricos.html">Eléctricos</a></li> 
+            <li><a href="formulario.html">Formulario</a></li> 
+        </ul>
+    </nav>
+
+    <header class="hero-header">
+        <h2>Encuentra el auto de tus sueños</h2>
+        <p>Tu próximo kilómetro empieza aquí.</p>
+    </header>
+      
+    <main class="content-container">
+
+        <section class="search-filter-section">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="carSearch" placeholder="Busca tu modelo o estilo de auto ideal..." onkeyup="filtrarAutos()">
+            </div>
+
+            <div class="filter-buttons">
+                <a href="sedanes.html" class="filter-btn">
+                    <span class="btn-icon">🚗</span>
+                    <div class="btn-text">
+                        <span>Ver Modelos</span>
+                        <strong>Sedanes</strong>
+                    </div>
+                </a>
+                <a href="suvs.html" class="filter-btn">
+                    <span class="btn-icon">🚙</span>
+                    <div class="btn-text">
+                        <span>Explorar todo terreno</span>
+                        <strong>SUVs</strong>
+                    </div>
+                </a>
+                <a href="deportivos.html" class="filter-btn">
+                    <span class="btn-icon">🏎️</span>
+                    <div class="btn-text">
+                        <span>Alta velocidad</span>
+                        <strong>Deportivos</strong>
+                    </div>
+                </a>
+                <a href="electricos.html" class="filter-btn">
+                    <span class="btn-icon">⚡</span>
+                    <div class="btn-text">
+                        <span>Futuro sustentable</span>
+                        <strong>Eléctricos</strong>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="mision-vision-container">
+            
+            <div class="card info-card reveal">
+                <div class="card-content">
+                    <div class="card-icon">🎯</div> 
+                    <h3>Nuestra Misión</h3>
+                    <p>Ofrecer a nuestros clientes una experiencia única y transparente en la adquisición de vehículos de alta calidad, conectando a las personas con el auto de sus sueños a través de un servicio excepcional y de confianza.</p>
+                </div>
+            </div>
+
+            <div class="card info-card reveal">
+                <div class="card-content">
+                    <div class="card-icon">👁️‍🗨️</div>
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser la plataforma y concesionaria líder en el mercado automotriz para el año 2030, reconocida por nuestra innovación digital, la excelencia de nuestro catálogo y el compromiso inquebrantable con la satisfacción del cliente.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+<!-- JAVASCRIPT: BUSCADOR MEJORADO + ANIMACIONES SCROLL REVEAL -->
+<script>
+    // Función para el Buscador Funcional en Tiempo Real (Busca en Tarjetas y Botones de Autos)
+    function filtrarAutos() {
+        let input = document.getElementById('carSearch').value.toLowerCase();
+        
+        // Seleccionamos tanto las tarjetas de información como los botones de autos
+        let elementosAFiltrar = document.querySelectorAll('.card, .filter-btn');
+
+        elementosAFiltrar.forEach(function(elemento) {
+            let textoElemento = elemento.innerText.toLowerCase();
+            
+            if (textoElemento.includes(input)) {
+                elemento.style.display = ""; // Muestra el elemento si coincide
+            } else {
+                elemento.style.display = "none"; // Lo oculta si no coincide
+            }
+        });
+    }
+
+    // Función para la Animación de Scroll (Reveal)
+    function revealElements() {
+        const reveals = document.querySelectorAll(".reveal");
+
+        for (let i = 0; i < reveals.length; i++) {
+            const windowHeight = window.innerHeight;
+            const elementTop = reveals[i].getBoundingClientRect().top;
+            const elementVisible = 100; 
+
+                if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            }
+        }
+    }
+
+    // Eventos del Sistema
+    window.addEventListener("scroll", revealElements);
+    document.addEventListener("DOMContentLoaded", revealElements);
+</script>
